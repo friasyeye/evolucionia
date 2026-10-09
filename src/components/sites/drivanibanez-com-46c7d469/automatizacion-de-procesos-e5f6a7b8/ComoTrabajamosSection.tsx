@@ -6,19 +6,19 @@ const TRUST_BLOCKS = [
     n: "01",
     title: "Diagnóstico",
     body: "Antes de proponer nada, entendemos cómo funciona tu negocio hoy: qué procesos se repiten, dónde se pierde tiempo y qué herramientas ya usas. Como agencia de automatización, no partimos de una solución prefabricada — partimos de tu caso concreto.",
-    img: "/images/servidoresjpg.jpg",
+    img: "/images/diagnostico.jpg",
   },
   {
     n: "02",
     title: "Diseño del sistema",
     body: "Con esa información diseñamos el sistema de automatización de procesos que tiene sentido para ti: qué se automatiza primero, con qué herramientas y en qué orden. No son soluciones de automatización genéricas que sirven para cualquiera — está pensado para encajar con cómo ya trabajas tú.",
-    img: "/images/datos.jpg",
+    img: "/images/diseño_sistemajpg.jpg",
   },
   {
     n: "03",
     title: "Implementación",
     body: "Construimos y conectamos el sistema a tus herramientas actuales — correo, documentos, CRM, lo que ya uséis. Llevamos tiempo montando sistemas de automatización para negocios distintos, así que sabemos qué conexiones son fiables y cuáles acaban dando problemas más adelante. Tu equipo sigue con lo suyo mientras nosotros montamos esto por detrás.",
-    img: "/images/mantenimiento.jpg",
+    img: "/images/implementation.jpg",
   },
   {
     n: "04",

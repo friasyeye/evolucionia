@@ -5,17 +5,17 @@ const CARDS = [
   {
     title: "Monitorización constante",
     body: "Los fallos pueden aparecer — estamos preparados para ellos. Vigilamos el sistema de forma continua para detectarlos a tiempo y resolverlos antes de que se conviertan en un problema mayor.",
-    img: "/images/servidoresjpg.jpg",
+    img: "/images/monitoring.jpg",
   },
   {
     title: "Crece si tu negocio crece",
     body: "Si más adelante hay más procesos que automatizar, el sistema se amplía sobre lo que ya existe — no hace falta empezar de cero cada vez.",
-    img: "/images/datos.jpg",
+    img: "/images/mantenimiento.jpg",
   },
   {
     title: "Sin permanencia forzada",
     body: "No hay contratos eternos ni penalizaciones por dejarlo. Si un día decides que ya no lo necesitas, te vas cuando quieras.",
-    img: "/images/mantenimiento.jpg",
+    img: "/images/crecimientojpg.jpg",
   },
 ];
 

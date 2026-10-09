@@ -25,13 +25,13 @@ export function AutomatizacionHero() {
           específicamente para tu forma de trabajar.
         </Reveal>
 
-        <Reveal className="relative mt-24 aspect-[3000/1014] w-full">
+        <Reveal className="relative mt-24 aspect-[3000/1014] w-full max-w-[760px]">
           <Image
             src="/images/bio-system-diagram.png"
             alt="Diagrama del sistema de automatización"
             fill
             quality={85}
-            sizes="(min-width: 1200px) 1200px, 100vw"
+            sizes="(min-width: 1200px) 760px, 100vw"
             className="object-contain"
           />
         </Reveal>
