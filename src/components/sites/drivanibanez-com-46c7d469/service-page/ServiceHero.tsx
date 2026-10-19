@@ -1,7 +1,8 @@
 import Image from "next/image";
 import { Reveal } from "../shared/Reveal";
+import type { ServicePageContent } from "./types";
 
-export function AutomatizacionHero() {
+export function ServiceHero({ title, subtitle, image }: ServicePageContent["hero"]) {
   return (
     <section
       id="top"
@@ -16,19 +17,17 @@ export function AutomatizacionHero() {
           as="h1"
           className="font-tight max-w-[26ch] text-[clamp(2.2rem,4.6vw,4rem)] font-semibold leading-[1.05] text-white"
         >
-          Automatización de procesos
+          {title}
         </Reveal>
 
         <Reveal className="mt-10 max-w-[52ch] text-[16px] leading-relaxed text-[#56c5f2]">
-          Antes de automatizar nada, miramos qué tareas se repiten siempre igual en tu negocio y
-          construimos un sistema de automatización de procesos hecho a tu medida, pensado
-          específicamente para tu forma de trabajar.
+          {subtitle}
         </Reveal>
 
         <Reveal className="relative mt-24 aspect-[3000/1014] w-full max-w-[760px]">
           <Image
-            src="/images/bio-system-diagram.png"
-            alt="Diagrama del sistema de automatización"
+            src={image.src}
+            alt={image.alt}
             fill
             quality={85}
             sizes="(min-width: 1200px) 760px, 100vw"

@@ -6,9 +6,9 @@ import { ServiciosFaqSection } from "@/components/sites/drivanibanez-com-46c7d46
 import { CitaSection } from "@/components/sites/drivanibanez-com-46c7d469/cita-69e26383/CitaSection";
 
 export const metadata: Metadata = {
-  title: "Servicios | Evolución IA",
+  title: "Servicios de IA para empresas",
   description:
-    "Automatización de procesos, chatbots y agentes de IA a medida. Miramos cómo funciona tu negocio antes de montar nada.",
+    "Automatización de procesos, chatbots y agentes de IA a medida. Miramos cómo funciona tu negocio antes de montar nada. ¿Hablamos?",
 };
 
 export default function ServiciosPage() {
@@ -18,7 +18,10 @@ export default function ServiciosPage() {
       <main className="flex-1">
         <ServiciosHero />
         <ServiciosFaqSection />
-        <CitaSection />
+        <CitaSection
+          ctaTitle="Cuéntanos qué te gustaría automatizar o mejorar con IA"
+          contextFieldLabel="¿Qué te gustaría automatizar o mejorar con IA?"
+        />
       </main>
       <SiteFooter />
     </>

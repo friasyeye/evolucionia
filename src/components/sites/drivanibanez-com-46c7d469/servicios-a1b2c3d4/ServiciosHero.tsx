@@ -14,13 +14,13 @@ const CARDS = [
     imgPosition: "25% center",
     title: "Chatbots",
     body: "Las preguntas que ya respondes cada día, respondidas sin que estés.",
-    href: "/servicios",
+    href: "/servicios/chatbots",
   },
   {
     img: "/images/logos/card-agentes-ia.jpg",
     title: "Agentes de IA",
     body: "Las decisiones de siempre, tomadas sin que nadie pare a tomarlas.",
-    href: "/servicios",
+    href: "/servicios/agentes-de-ia",
   },
 ];
 

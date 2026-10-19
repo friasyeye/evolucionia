@@ -1,25 +1,12 @@
 import Image from "next/image";
 import { Reveal } from "../shared/Reveal";
+import type { ServicePageContent } from "./types";
 
-const CARDS = [
-  {
-    title: "Monitorización constante",
-    body: "Los fallos pueden aparecer — estamos preparados para ellos. Vigilamos el sistema de forma continua para detectarlos a tiempo y resolverlos antes de que se conviertan en un problema mayor.",
-    img: "/images/monitoring.jpg",
-  },
-  {
-    title: "Crece si tu negocio crece",
-    body: "Si más adelante hay más procesos que automatizar, el sistema se amplía sobre lo que ya existe — no hace falta empezar de cero cada vez.",
-    img: "/images/mantenimiento.jpg",
-  },
-  {
-    title: "Sin permanencia forzada",
-    body: "No hay contratos eternos ni penalizaciones por dejarlo. Si un día decides que ya no lo necesitas, te vas cuando quieras.",
-    img: "/images/crecimientojpg.jpg",
-  },
-];
-
-export function SoporteSection() {
+export function ServicePostDeliverySection({
+  title,
+  subtitle,
+  cards,
+}: ServicePageContent["postDelivery"]) {
   return (
     <section className="w-full bg-white px-5 py-20 md:px-8 md:py-28">
       <div className="mx-auto w-full max-w-[1200px]">
@@ -27,15 +14,15 @@ export function SoporteSection() {
           as="h2"
           className="font-tight max-w-[20ch] text-[clamp(2rem,3.4vw,2.8rem)] font-semibold leading-[1.05] text-[#07357e]"
         >
-          Esto no acaba en la entrega
+          {title}
         </Reveal>
 
         <Reveal className="mt-5 max-w-[52ch] text-[16px] leading-relaxed text-[#07357e]/80">
-          Así seguimos después de que el sistema esté funcionando.
+          {subtitle}
         </Reveal>
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {CARDS.map((card) => (
+          {cards.map((card) => (
             <Reveal key={card.title}>
               <article
                 className="flex h-full flex-col rounded-[8px] p-8"

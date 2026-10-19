@@ -20,7 +20,23 @@ function formatPhone(raw: string) {
   return `+34 ${groups.join(" ")}`.trimEnd();
 }
 
-export function CitaSection() {
+type CitaSectionProps = {
+  /** Titular del CTA; la última palabra se muestra en negrita. */
+  ctaTitle?: string;
+  /** Placeholder del campo contextual del formulario. */
+  contextFieldLabel?: string;
+};
+
+function splitLastWord(text: string) {
+  const i = text.lastIndexOf(" ");
+  return i === -1 ? ["", text] : [text.slice(0, i + 1), text.slice(i + 1)];
+}
+
+export function CitaSection({
+  ctaTitle = "Cuéntanos tu caso",
+  contextFieldLabel = "¿Qué te gustaría automatizar?",
+}: CitaSectionProps = {}) {
+  const [titleStart, titleEnd] = splitLastWord(ctaTitle);
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [phone, setPhone] = useState("+34 ");
 
@@ -60,7 +76,8 @@ export function CitaSection() {
       {/* header text */}
       <div className="mx-auto max-w-[1000px] text-center">
         <h1 className="font-tight text-[clamp(2rem,3.4vw,2.7rem)] font-normal text-white">
-          Cuéntanos tu <span className="font-bold">caso</span>
+          {titleStart}
+          <span className="font-bold">{titleEnd}</span>
         </h1>
         <p className="mx-auto mt-3 max-w-[46ch] text-[17px] text-white/90">
           Te respondemos en menos de 24 horas
@@ -132,7 +149,7 @@ export function CitaSection() {
             type="text"
             name="automatizar"
             required
-            placeholder="¿Qué te gustaría automatizar?"
+            placeholder={contextFieldLabel}
             className="border-b border-[#07357e] bg-transparent px-2 py-2 text-[14px] text-[#07357e] placeholder:text-[#07357e]/70 focus:outline-none"
           />
           <input

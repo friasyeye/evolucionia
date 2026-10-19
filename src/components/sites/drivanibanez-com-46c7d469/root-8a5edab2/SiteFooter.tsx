@@ -30,6 +30,7 @@ const COLUMNS = [
       { label: "Automatización de procesos", href: "/servicios" },
       { label: "Chatbots", href: "/servicios" },
       { label: "Agentes de IA", href: "/servicios" },
+      { label: "Consultoría de IA", href: "/servicios/consultoria-de-ia" },
     ],
   },
 ];
