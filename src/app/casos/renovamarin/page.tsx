@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site/layout/SiteHeader";
 import { SiteFooter } from "@/components/site/layout/SiteFooter";
-import { CaseStudyLayout } from "@/components/site/casos-de-exito/CaseStudyLayout";
-import { renovamarinCase } from "@/components/site/casos-de-exito/renovamarin";
+import { CaseStudyLayout } from "@/components/site/casos/CaseStudyLayout";
+import { renovamarinCase } from "@/components/site/casos/renovamarin";
 
 export const metadata: Metadata = {
   title: "Renovamarin | Casos de éxito | Evolución IA",

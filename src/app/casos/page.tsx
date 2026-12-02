@@ -15,7 +15,7 @@ const CASES = [
     title: "Así tiene Renovamarin todo su histórico de proyectos en un solo asistente",
     stat: "70%",
     desc: "menos tiempo buscando precedentes de proyectos anteriores",
-    href: "/casos-de-exito/renovamarin",
+    href: "/casos/renovamarin",
     imageSrc: "/images/renovamarin-caso.jpg",
     logoSrc: "/images/logos/renovamarin.webp",
     logoWidthClass: "w-[26%] max-w-[110px]",
@@ -25,7 +25,7 @@ const CASES = [
     title: "Cómo Obras Insignia dejó de perder tiempo bajando y subiendo fotos de sus obras a mano",
     stat: "90%",
     desc: "menos tiempo subiendo fotos de obra a mano",
-    href: "/casos-de-exito/obras-insignia",
+    href: "/casos/obras-insignia",
     imageSrc: "/images/insignia-caso.jpg",
     logoSrc: "/images/logos/insigna.webp",
     logoWidthClass: "w-[26%] max-w-[110px]",
@@ -35,7 +35,7 @@ const CASES = [
     title: "Cómo Eko Tour Tennis Academy eliminó los errores en la documentación de sus alumnos",
     stat: "85%",
     desc: "menos errores en la documentación de cada inscripción",
-    href: "/casos-de-exito/eko-tour",
+    href: "/casos/eko-tour",
     imageSrc: "/images/eko-tour-caso.jpg",
     logoSrc: "/images/logos/eko_tour.webp",
     logoWidthClass: "w-[16%] max-w-[70px]",
@@ -112,7 +112,7 @@ export default function CasosDeExitoPage() {
           </Reveal>
 
           <Reveal className="mt-6">
-            <a href="/casos-de-exito/mao-studio" className="grid overflow-hidden rounded-2xl bg-white md:grid-cols-2">
+            <a href="/casos/mao-studio" className="grid overflow-hidden rounded-2xl bg-white md:grid-cols-2">
               <div className="flex flex-col justify-between gap-10 p-8 md:p-16">
                 <div>
                   <p className="font-tight text-[0.8rem] font-semibold uppercase tracking-[0.15em] text-[#1e8dc4]">

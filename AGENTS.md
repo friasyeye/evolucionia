@@ -30,7 +30,7 @@ src/components/site/
   home/                     # Secciones de la home
   servicios/                # Índice de servicios
   service-page/             # Plantilla y contenido de cada servicio
-  casos-de-exito/           # Plantilla y contenido de cada caso
+  casos/           # Plantilla y contenido de cada caso
   contacto/                 # Formulario de contacto
   shared/                   # Componentes comunes e iconos
 public/images/              # Imágenes

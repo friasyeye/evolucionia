@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site/layout/SiteHeader";
 import { SiteFooter } from "@/components/site/layout/SiteFooter";
-import { CaseStudyLayout } from "@/components/site/casos-de-exito/CaseStudyLayout";
-import { decorRevestimientosCase } from "@/components/site/casos-de-exito/decor-revestimientos";
+import { CaseStudyLayout } from "@/components/site/casos/CaseStudyLayout";
+import { decorRevestimientosCase } from "@/components/site/casos/decor-revestimientos";
 
 export const metadata: Metadata = {
   title: "Decor Revestimientos | Casos de éxito | Evolución IA",

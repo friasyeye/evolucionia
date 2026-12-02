@@ -10,12 +10,12 @@ const STATIC_PATHS = [
   "/servicios/agentes-de-ia",
   "/servicios/consultoria-de-ia",
   "/servicios/agencia-n8n",
-  "/casos-de-exito",
-  "/casos-de-exito/mao-studio",
-  "/casos-de-exito/renovamarin",
-  "/casos-de-exito/obras-insignia",
-  "/casos-de-exito/eko-tour",
-  "/casos-de-exito/decor-revestimientos",
+  "/casos",
+  "/casos/mao-studio",
+  "/casos/renovamarin",
+  "/casos/obras-insignia",
+  "/casos/eko-tour",
+  "/casos/decor-revestimientos",
   "/contacto",
 ];
 

@@ -40,7 +40,7 @@ export function CaseStudyLayout({ data }: { data: CaseStudyData }) {
     <main className="w-full pt-[60px] text-[#07357e]" style={{ backgroundColor: "#eef4fb" }}>
       <div className="mx-auto w-full max-w-[1520px] px-5 py-16 md:px-14 md:py-20">
         <a
-          href="/casos-de-exito"
+          href="/casos"
           className="inline-flex items-center gap-2 text-[13px] text-[#07357e]/60 transition-colors hover:text-[#07357e]"
         >
           <ArrowRightIcon className="h-3.5 w-3.5 rotate-180" />

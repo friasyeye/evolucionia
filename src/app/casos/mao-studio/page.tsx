@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site/layout/SiteHeader";
 import { SiteFooter } from "@/components/site/layout/SiteFooter";
-import { CaseStudyLayout } from "@/components/site/casos-de-exito/CaseStudyLayout";
-import { maoStudioCase } from "@/components/site/casos-de-exito/mao-studio";
+import { CaseStudyLayout } from "@/components/site/casos/CaseStudyLayout";
+import { maoStudioCase } from "@/components/site/casos/mao-studio";
 
 export const metadata: Metadata = {
   title: "Mao Studio | Casos de éxito | Evolución IA",

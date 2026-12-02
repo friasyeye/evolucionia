@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site/layout/SiteHeader";
 import { SiteFooter } from "@/components/site/layout/SiteFooter";
-import { CaseStudyLayout } from "@/components/site/casos-de-exito/CaseStudyLayout";
-import { obrasInsigniaCase } from "@/components/site/casos-de-exito/obras-insignia";
+import { CaseStudyLayout } from "@/components/site/casos/CaseStudyLayout";
+import { obrasInsigniaCase } from "@/components/site/casos/obras-insignia";
 
 export const metadata: Metadata = {
   title: "Obras Insignia | Casos de éxito | Evolución IA",

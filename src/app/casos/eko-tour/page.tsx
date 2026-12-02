@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/site/layout/SiteHeader";
 import { SiteFooter } from "@/components/site/layout/SiteFooter";
-import { CaseStudyLayout } from "@/components/site/casos-de-exito/CaseStudyLayout";
-import { ekoTourCase } from "@/components/site/casos-de-exito/eko-tour";
+import { CaseStudyLayout } from "@/components/site/casos/CaseStudyLayout";
+import { ekoTourCase } from "@/components/site/casos/eko-tour";
 
 export const metadata: Metadata = {
   title: "Eko Tour Tennis Academy | Casos de éxito | Evolución IA",
