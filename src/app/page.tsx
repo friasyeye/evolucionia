@@ -7,7 +7,7 @@ import { BioSection } from "@/components/site/home/BioSection";
 import { MetodoSection } from "@/components/site/home/MetodoSection";
 import { ResultadosSection } from "@/components/site/home/ResultadosSection";
 import { IntegracionesSection } from "@/components/site/home/IntegracionesSection";
-// LeadMagnetSection: retirada de la home a propósito (ver AGENTS.md / pedir
+// LeadMagnetSection: retirada de la home a propósito (pedir
 // contexto antes de reactivar). El componente se queda en el repo sin usar.
 import { FaqSection } from "@/components/site/home/FaqSection";
 import { ClosingCtaSection } from "@/components/site/home/ClosingCtaSection";
