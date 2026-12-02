@@ -4,6 +4,7 @@ const BASE_URL = "https://evolucionia.com";
 
 const STATIC_PATHS = [
   "",
+  "/agencia-ia",
   "/servicios",
   "/servicios/automatizacion-de-procesos",
   "/servicios/chatbots",

@@ -15,7 +15,13 @@ const CLIENT_LOGOS = [
   { src: "/images/logos/renovamarin.webp", alt: "Renovamarin", width: 297, height: 48, heightClass: "h-[0.7rem] sm:h-3.5 md:h-[1.35rem]" },
 ];
 
-export function HeroSection() {
+interface HeroSectionProps {
+  h1: string;
+  headline: string;
+  body: string;
+}
+
+export function HeroSection({ h1, headline, body }: HeroSectionProps) {
   return (
     <section
       id="top"
@@ -54,20 +60,20 @@ export function HeroSection() {
       {/* content */}
       <div className="relative flex min-h-[100svh] w-full flex-col">
         <div className="mx-auto w-full max-w-[1480px] flex-1 px-6 pt-[26svh] sm:px-8 sm:pt-[28svh] md:px-14 md:pt-[25svh] lg:px-20">
-          {/* "Agencia IA" is the page's H1. It stays right here in DOM/reading
+          {/* The `h1` prop is the page's H1. It stays right here in DOM/reading
               order — immediately before the H2 — for semantics, accessibility
               and SEO, but is visually hidden (`sr-only`) at this spot. Its
               visual presentation moves down next to the client-logo strip via
               the plain <p> labelled "visual H1 echo" below, matching the
               Ringr AI reference layout without duplicating a real heading or
               disturbing heading order for assistive tech / search engines. */}
-          <div className="flex max-w-[780px] flex-col text-left">
-            <h1 className="sr-only">Agencia de IA</h1>
-            <h2 className="font-tight text-[clamp(2rem,4.2vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.02em] text-white">
-              Automatización e IA diseñada a medida para empresas
+          <div className="flex max-w-[960px] flex-col text-left">
+            <h1 className="sr-only">{h1}</h1>
+            <h2 className="text-balance font-tight text-[clamp(2rem,4.2vw,3.25rem)] font-semibold leading-[1.12] tracking-[-0.02em] text-white">
+              {headline}
             </h2>
             <p className="mt-4 max-w-[52ch] text-[clamp(0.95rem,1.15vw,1.125rem)] font-light leading-relaxed text-white/85">
-              ¿Tareas repetitivas que le quitan tiempo a tu equipo? ¿Información repartida entre WhatsApp, email y carpetas sueltas? En Evolución IA desarrollamos automatizaciones, chatbots y agentes de IA a medida que se adaptan a cómo ya trabaja tu equipo, y te devuelven tiempo para lo que de verdad importa.
+              {body}
             </p>
           </div>
         </div>
@@ -79,19 +85,19 @@ export function HeroSection() {
             se edita a gris, así se puede reutilizar en cualquier fondo
             (ver conversación: por qué el color se aplica en CSS, no en el asset). */}
         <div className="mx-auto w-full max-w-[1480px] px-6 pb-10 sm:px-8 md:px-14 md:pb-12 lg:px-20">
-          <div className="flex flex-col items-center gap-5 border-t border-white/15 pt-6 md:flex-row md:items-center md:justify-between md:gap-8">
-            <div className="flex flex-col items-center gap-1 text-center md:items-start md:text-left">
-              {/* Visual stand-in for the H1 above ("Agencia IA"), aria-hidden so
+          <div className="flex flex-col items-center gap-5 border-t border-white/15 pt-6 md:flex-row md:items-center md:justify-between md:gap-5 lg:gap-8">
+            <div className="flex flex-col items-center gap-1 text-center md:max-w-[190px] md:items-start md:text-left lg:max-w-[260px] xl:max-w-none">
+              {/* Visual stand-in for the H1 above, aria-hidden so
                   screen readers don't hear it twice — the real, accessible H1
                   lives with the main heading block. */}
               <p aria-hidden className="font-tight text-[0.72rem] font-semibold tracking-[0.02em] text-white/60">
-                Agencia de IA
+                {h1}
               </p>
               <p className="font-tight text-[0.8rem] font-semibold leading-snug text-cyan-accent">
                 Ver casos de éxito
               </p>
             </div>
-            <div className="flex w-full flex-nowrap items-center justify-between gap-x-2 opacity-70 grayscale [filter:brightness(0)_invert(1)] sm:justify-center sm:gap-x-6 md:w-auto md:flex-wrap md:gap-x-12 md:gap-y-5">
+            <div className="flex w-full flex-nowrap items-center justify-between gap-x-2 opacity-70 grayscale [filter:brightness(0)_invert(1)] sm:justify-center sm:gap-x-6 md:w-auto md:gap-x-4 lg:gap-x-7 xl:gap-x-12">
               {CLIENT_LOGOS.map((logo) => (
                 // unoptimized: son PNG originales sin SVG disponible, ya
                 // exportados a WebP y a su tamaño de render real (ver

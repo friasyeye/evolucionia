@@ -16,9 +16,9 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
-  title: "Agencia de Inteligencia Artificial para empresas | Evolución IA",
+  title: "Automatización para estudios de arquitectura | Evolución IA",
   description:
-    "Desarrollamos automatizaciones de procesos, chatbots y agentes de IA a medida para que tu negocio escale y se posicione por delante de su competencia. ¡Pide tu Auditoría!",
+    "Partner tecnológico para estudios de arquitectura y construcción. Automatizamos tareas y conectamos tus herramientas con sistemas a medida.",
   icons: {
     icon: "/seo/favicon.png",
     apple: "/seo/favicon.png",
