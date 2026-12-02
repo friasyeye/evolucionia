@@ -15,7 +15,7 @@ const CASES = [
     title: "Así tiene Renovamarin todo su histórico de proyectos en un solo asistente",
     stat: "70%",
     desc: "menos tiempo buscando precedentes de proyectos anteriores",
-    href: "/casos-de-exito/montea-arquitectura",
+    href: "/casos-de-exito/renovamarin",
     imageSrc: "/images/renovamarin-caso.jpg",
     logoSrc: "/images/logos/renovamarin.webp",
     logoWidthClass: "w-[26%] max-w-[110px]",

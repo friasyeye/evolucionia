@@ -1,6 +1,6 @@
 import type { CaseStudyData } from "./CaseStudyLayout";
 
-export const monteaArquitecturaCase: CaseStudyData = {
+export const renovamarinCase: CaseStudyData = {
   closingPitch: (
     <>
       Si tu estudio también tiene años de proyectos repartidos en carpetas que nadie tiene tiempo

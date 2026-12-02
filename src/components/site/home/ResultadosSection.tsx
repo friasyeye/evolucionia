@@ -3,7 +3,7 @@ import { Reveal } from "../shared/Reveal";
 
 const CARDS = [
   { title: "Mao Studio", stat: "25h/mes", desc: "liberadas del trabajo administrativo de gestionar cada expediente a mano.", href: "/casos-de-exito/mao-studio" },
-  { title: "Renovamarin", stat: "70%", desc: "menos tiempo buscando cómo se resolvió algo en un proyecto anterior.", href: "/casos-de-exito/montea-arquitectura" },
+  { title: "Renovamarin", stat: "70%", desc: "menos tiempo buscando cómo se resolvió algo en un proyecto anterior.", href: "/casos-de-exito/renovamarin" },
   { title: "Obras Insignia", stat: "90%", desc: "menos tiempo dedicado a bajar y subir fotos de obra cada día.", href: "/casos-de-exito/obras-insignia" },
   { title: "Eko Tour Tennis Academy", stat: "85%", desc: "menos errores en la documentación de cada inscripción.", href: "/casos-de-exito/eko-tour" },
   { title: "Decor Revestimientos", stat: "~7h/semana", desc: "menos dedicadas a preparar cada presupuesto.", href: "/casos-de-exito/decor-revestimientos" },

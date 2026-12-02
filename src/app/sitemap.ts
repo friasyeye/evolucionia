@@ -12,7 +12,7 @@ const STATIC_PATHS = [
   "/servicios/agencia-n8n",
   "/casos-de-exito",
   "/casos-de-exito/mao-studio",
-  "/casos-de-exito/montea-arquitectura",
+  "/casos-de-exito/renovamarin",
   "/casos-de-exito/obras-insignia",
   "/casos-de-exito/eko-tour",
   "/casos-de-exito/decor-revestimientos",
