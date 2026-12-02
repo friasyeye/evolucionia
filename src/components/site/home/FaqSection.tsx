@@ -35,7 +35,7 @@ const FAQ = [
   },
 ];
 
-export function FaqSection() {
+export function FaqSection({ items = FAQ }: { items?: { q: string; a: string }[] }) {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
@@ -46,7 +46,7 @@ export function FaqSection() {
         </h2>
 
         <div className="mt-12 divide-y divide-[#07357e]/12 border-y border-[#07357e]/12">
-          {FAQ.map((item, i) => {
+          {items.map((item, i) => {
             const isOpen = open === i;
             return (
               <div key={i}>
