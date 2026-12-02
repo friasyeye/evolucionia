@@ -35,7 +35,16 @@ const COLUMNS = [
   },
 ];
 
-export function SiteFooter() {
+interface SiteFooterProps {
+  tagline?: string;
+  /** La home no menciona chatbots. */
+  hideChatbots?: boolean;
+}
+
+export function SiteFooter({
+  tagline = "Montamos servicios de IA para empresas, simples de usar y fiables, que trabajan por detrás mientras tu equipo decide.",
+  hideChatbots = false,
+}: SiteFooterProps) {
   return (
     <footer
       className="relative w-full overflow-hidden text-white"
@@ -50,8 +59,7 @@ export function SiteFooter() {
 
           <div className="flex flex-col gap-6">
             <p className="max-w-[36ch] text-[15px] leading-relaxed text-white/80">
-              Montamos servicios de IA para empresas, simples de usar y fiables, que trabajan por
-              detrás mientras tu equipo decide.
+              {tagline}
             </p>
             <a
               href="https://calendar.app.google/cde2o1czTcgHYRyz5"
@@ -73,7 +81,9 @@ export function SiteFooter() {
                 {col.title}
               </h3>
               <ul className="space-y-2.5">
-                {col.links.map((l) => (
+                {col.links
+                  .filter((link) => !(hideChatbots && link.label === "Chatbots"))
+                  .map((l) => (
                   <li key={l.label}>
                     <a
                       href={l.href}

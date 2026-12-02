@@ -2,7 +2,16 @@ import Image from "next/image";
 import { PlusIcon } from "../shared/icons";
 import { Reveal } from "../shared/Reveal";
 
-const CARDS = [
+interface ServiceCard {
+  img: string;
+  imgPosition?: string;
+  title: string;
+  body: string;
+  href?: string;
+}
+
+// Contenido por defecto: el que usa /agencia-ia.
+const CARDS: ServiceCard[] = [
   {
     img: "/images/logos/card-automatizacion-procesos.jfif",
     title: "Automatización de procesos",
@@ -21,7 +30,15 @@ const CARDS = [
   },
 ];
 
-export function WorkTransformImagesSection() {
+interface WorkTransformImagesSectionProps {
+  heading?: string;
+  cards?: ServiceCard[];
+}
+
+export function WorkTransformImagesSection({
+  heading = "Montamos servicios de IA para empresas, simples de usar y fiables, que trabajan por detrás mientras tu equipo decide.",
+  cards = CARDS,
+}: WorkTransformImagesSectionProps) {
   return (
     <section
       className="relative w-full px-5 pt-24 pb-24 md:px-8"
@@ -32,15 +49,15 @@ export function WorkTransformImagesSection() {
           as="h2"
           className="font-tight max-w-[32ch] text-[clamp(2rem,3vw,2.6rem)] font-semibold leading-[1.05] text-[#07357e]"
         >
-          Montamos servicios de IA para empresas, simples de usar y fiables, que trabajan por detrás mientras tu equipo decide.
+          {heading}
         </Reveal>
 
         {/* explorar cards */}
         <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {CARDS.map((card) => (
+          {cards.map((card) => (
             <Reveal key={card.title}>
               <a
-                href="/servicios"
+                href={card.href ?? "/servicios"}
                 className="group relative block aspect-[3/4] w-full overflow-hidden rounded-[2px]"
               >
                 <Image
