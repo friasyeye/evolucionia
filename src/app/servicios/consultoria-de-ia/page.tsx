@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { ServicePage } from "@/components/sites/drivanibanez-com-46c7d469/service-page/ServicePage";
-import { CONSULTORIA_IA_CONTENT } from "@/components/sites/drivanibanez-com-46c7d469/service-page/content/consultoria-ia";
+import { ServicePage } from "@/components/site/service-page/ServicePage";
+import { CONSULTORIA_IA_CONTENT } from "@/components/site/service-page/content/consultoria-ia";
 
 export const metadata: Metadata = {
   title: "Consultoría de IA | Diagnóstico gratuito",

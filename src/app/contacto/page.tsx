@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import { SiteHeader } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteHeader";
-import { SiteFooter } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteFooter";
-import { CitaSection } from "@/components/sites/drivanibanez-com-46c7d469/cita-69e26383/CitaSection";
+import { SiteHeader } from "@/components/site/layout/SiteHeader";
+import { SiteFooter } from "@/components/site/layout/SiteFooter";
+import { ContactoSection } from "@/components/site/contacto/ContactoSection";
 
 export const metadata: Metadata = {
   title: "Contacto | Evolución IA",
@@ -13,7 +13,7 @@ export default function ContactoPage() {
     <>
       <SiteHeader />
       <main className="flex-1">
-        <CitaSection />
+        <ContactoSection />
       </main>
       <SiteFooter />
     </>

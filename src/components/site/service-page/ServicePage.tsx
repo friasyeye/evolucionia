@@ -1,6 +1,6 @@
-import { SiteHeader } from "../root-8a5edab2/SiteHeader";
-import { SiteFooter } from "../root-8a5edab2/SiteFooter";
-import { CitaSection } from "../cita-69e26383/CitaSection";
+import { SiteHeader } from "../layout/SiteHeader";
+import { SiteFooter } from "../layout/SiteFooter";
+import { ContactoSection } from "../contacto/ContactoSection";
 import { ServiceHero } from "./ServiceHero";
 import { ServiceProcessSection } from "./ServiceProcessSection";
 import { ServicePostDeliverySection } from "./ServicePostDeliverySection";
@@ -16,7 +16,7 @@ export function ServicePage({ content }: { content: ServicePageContent }) {
         <ServiceProcessSection intro={content.intro} phases={content.phases} />
         <ServicePostDeliverySection {...content.postDelivery} />
         <ServiceFaqSection faqs={content.faqs} />
-        <CitaSection {...content.cta} />
+        <ContactoSection {...content.cta} />
       </main>
       <SiteFooter />
     </>

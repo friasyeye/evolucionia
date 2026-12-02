@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { ServicePage } from "@/components/sites/drivanibanez-com-46c7d469/service-page/ServicePage";
-import { AGENTES_IA_CONTENT } from "@/components/sites/drivanibanez-com-46c7d469/service-page/content/agentes-ia";
+import { ServicePage } from "@/components/site/service-page/ServicePage";
+import { AGENTES_IA_CONTENT } from "@/components/site/service-page/content/agentes-ia";
 
 export const metadata: Metadata = {
   title: "Desarrollo de agentes de IA | Agencia de agentes de IA",

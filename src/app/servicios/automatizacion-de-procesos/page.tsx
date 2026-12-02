@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { ServicePage } from "@/components/sites/drivanibanez-com-46c7d469/service-page/ServicePage";
-import { AUTOMATIZACION_CONTENT } from "@/components/sites/drivanibanez-com-46c7d469/service-page/content/automatizacion";
+import { ServicePage } from "@/components/site/service-page/ServicePage";
+import { AUTOMATIZACION_CONTENT } from "@/components/site/service-page/content/automatizacion";
 
 export const metadata: Metadata = {
   title: "Automatización de procesos | Agencia de automatización con IA",

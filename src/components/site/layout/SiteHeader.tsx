@@ -10,7 +10,7 @@ const NAV = [
   { label: "Contacto", href: "/contacto" },
 ];
 
-const CITA_HREF = "https://calendar.app.google/cde2o1czTcgHYRyz5";
+const AGENDA_HREF = "https://calendar.app.google/cde2o1czTcgHYRyz5";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -62,7 +62,7 @@ export function SiteHeader() {
         </nav>
 
         <a
-          href={CITA_HREF}
+          href={AGENDA_HREF}
           target="_blank"
           rel="noopener noreferrer"
           className="hidden items-center rounded-full border border-[#56c5f2] bg-[#56c5f2] px-5 py-2 text-[15px] text-white transition-colors hover:border-[#1e8dc4] hover:bg-[#1e8dc4] lg:flex"
@@ -108,7 +108,7 @@ export function SiteHeader() {
             </Link>
           ))}
           <a
-            href={CITA_HREF}
+            href={AGENDA_HREF}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}

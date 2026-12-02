@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { SiteHeader } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteHeader";
-import { SiteFooter } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteFooter";
-import { Reveal } from "@/components/sites/drivanibanez-com-46c7d469/shared/Reveal";
+import { SiteHeader } from "@/components/site/layout/SiteHeader";
+import { SiteFooter } from "@/components/site/layout/SiteFooter";
+import { Reveal } from "@/components/site/shared/Reveal";
 
 export const metadata: Metadata = {
   title: "Casos de éxito | Evolución IA",
@@ -100,7 +100,7 @@ export default function CasosDeExitoPage() {
                 </a>
 
                 <div className="mt-8 w-full overflow-hidden md:mt-10">
-                  <div className="di-marquee" style={{ animationDuration: "60s" }} aria-hidden>
+                  <div className="evo-marquee" style={{ animationDuration: "60s" }} aria-hidden>
                     <LogoRow />
                     <LogoRow />
                     <LogoRow />

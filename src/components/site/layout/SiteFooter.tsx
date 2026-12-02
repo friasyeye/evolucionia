@@ -112,7 +112,7 @@ export function SiteFooter() {
       {/* bottom marquee */}
       <div className="w-full overflow-hidden border-t border-white/10 py-8">
         <div
-          className="di-marquee text-[clamp(2rem,5.5vw,4.5rem)] leading-none"
+          className="evo-marquee text-[clamp(2rem,5.5vw,4.5rem)] leading-none"
           aria-hidden
         >
           {/* 4 copias (no 2): con solo dos, en pantallas anchas cada mitad

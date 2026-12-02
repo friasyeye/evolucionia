@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { SiteHeader } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteHeader";
-import { SiteFooter } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteFooter";
-import { ServiciosHero } from "@/components/sites/drivanibanez-com-46c7d469/servicios-a1b2c3d4/ServiciosHero";
-import { ServiciosFaqSection } from "@/components/sites/drivanibanez-com-46c7d469/servicios-a1b2c3d4/ServiciosFaqSection";
-import { CitaSection } from "@/components/sites/drivanibanez-com-46c7d469/cita-69e26383/CitaSection";
+import { SiteHeader } from "@/components/site/layout/SiteHeader";
+import { SiteFooter } from "@/components/site/layout/SiteFooter";
+import { ServiciosHero } from "@/components/site/servicios/ServiciosHero";
+import { ServiciosFaqSection } from "@/components/site/servicios/ServiciosFaqSection";
+import { ContactoSection } from "@/components/site/contacto/ContactoSection";
 
 export const metadata: Metadata = {
   title: "Servicios de IA para empresas",
@@ -18,7 +18,7 @@ export default function ServiciosPage() {
       <main className="flex-1">
         <ServiciosHero />
         <ServiciosFaqSection />
-        <CitaSection
+        <ContactoSection
           ctaTitle="Cuéntanos qué te gustaría automatizar o mejorar con IA"
           contextFieldLabel="¿Qué te gustaría automatizar o mejorar con IA?"
         />

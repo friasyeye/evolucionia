@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Inter_Tight } from "next/font/google";
-import { WhatsappFloatButton } from "@/components/sites/drivanibanez-com-46c7d469/shared/WhatsappFloatButton";
+import { WhatsappFloatButton } from "@/components/site/shared/WhatsappFloatButton";
 import "./globals.css";
 
 const inter = Inter({

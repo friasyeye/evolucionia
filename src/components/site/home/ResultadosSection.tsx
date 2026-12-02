@@ -9,10 +9,10 @@ const CARDS = [
   { title: "Decor Revestimientos", stat: "~7h/semana", desc: "menos dedicadas a preparar cada presupuesto.", href: "/casos-de-exito/decor-revestimientos" },
 ];
 
-export function EspecialidadesSection() {
+export function ResultadosSection() {
   return (
     <section
-      id="especialidades"
+      id="resultados"
       className="w-full px-5 py-24 md:px-8"
       style={{ background: "linear-gradient(135deg, #0a3f8f 0%, #1e5bb0 55%, #3f86cf 100%)" }}
     >

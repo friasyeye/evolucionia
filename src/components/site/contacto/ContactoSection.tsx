@@ -20,7 +20,7 @@ function formatPhone(raw: string) {
   return `+34 ${groups.join(" ")}`.trimEnd();
 }
 
-type CitaSectionProps = {
+type ContactoSectionProps = {
   /** Titular del CTA; la última palabra se muestra en negrita. */
   ctaTitle?: string;
   /** Placeholder del campo contextual del formulario. */
@@ -32,10 +32,10 @@ function splitLastWord(text: string) {
   return i === -1 ? ["", text] : [text.slice(0, i + 1), text.slice(i + 1)];
 }
 
-export function CitaSection({
+export function ContactoSection({
   ctaTitle = "Cuéntanos tu caso",
   contextFieldLabel = "¿Qué te gustaría automatizar?",
-}: CitaSectionProps = {}) {
+}: ContactoSectionProps = {}) {
   const [titleStart, titleEnd] = splitLastWord(ctaTitle);
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [phone, setPhone] = useState("+34 ");

@@ -1,6 +1,6 @@
 import { Reveal } from "../shared/Reveal";
 
-export function MedicinaRealSection() {
+export function DeCeroAFuncionandoSection() {
   return (
     <section className="w-full bg-white px-5 py-20 md:px-8 md:py-24">
       <div className="mx-auto grid w-full max-w-[1200px] gap-10 md:grid-cols-3">

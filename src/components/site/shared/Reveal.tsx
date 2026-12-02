@@ -36,7 +36,7 @@ export function Reveal({ children, as: Tag = "div", className, delay = 0 }: Reve
   return (
     <Tag
       ref={ref}
-      className={cn("di-reveal", inView && "is-in", className)}
+      className={cn("evo-reveal", inView && "is-in", className)}
       style={delay ? { transitionDelay: `${delay}ms` } : undefined}
     >
       {children}

@@ -11,7 +11,7 @@
   --font-mono: ui-monospace, monospace;
   --font-heading: var(--font-inter-tight), var(--font-inter), sans-serif;
   --font-display: var(--font-inter-tight), sans-serif;
-  /* drivanibanez.com brand tokens */
+  /* Colores de marca */
   --color-brand: #07357e;
   --color-cyan: #56c5f2;
   --color-ink: #f5f5f5;
@@ -135,7 +135,7 @@
   }
 }
 
-/* ============ drivanibanez.com clone utilities ============ */
+/* ============ Utilidades del sitio ============ */
 .font-display {
   font-family: var(--font-display);
 }
@@ -163,12 +163,12 @@
 }
 
 /* Hero infinite marquee */
-.di-marquee {
+.evo-marquee {
   display: flex;
   width: max-content;
-  animation: di-marquee 30s linear infinite;
+  animation: evo-marquee 30s linear infinite;
 }
-@keyframes di-marquee {
+@keyframes evo-marquee {
   from {
     transform: translateX(0);
   }
@@ -178,7 +178,7 @@
 }
 
 /* Scroll-reveal: blur + rise + fade (approximates GSAP SplitText) */
-.di-reveal {
+.evo-reveal {
   opacity: 0;
   filter: blur(10px);
   transform: translateY(24px);
@@ -188,7 +188,7 @@
     transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, filter, transform;
 }
-.di-reveal.is-in {
+.evo-reveal.is-in {
   opacity: 1;
   filter: blur(0);
   transform: translateY(0);
@@ -307,10 +307,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .di-marquee {
+  .evo-marquee {
     animation: none;
   }
-  .di-reveal {
+  .evo-reveal {
     opacity: 1;
     filter: none;
     transform: none;

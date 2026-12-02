@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { SiteHeader } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteHeader";
-import { SiteFooter } from "@/components/sites/drivanibanez-com-46c7d469/root-8a5edab2/SiteFooter";
-import { CaseStudyLayout } from "@/components/sites/drivanibanez-com-46c7d469/casos-de-exito/CaseStudyLayout";
-import { maoStudioCase } from "@/components/sites/drivanibanez-com-46c7d469/casos-de-exito/mao-studio";
+import { SiteHeader } from "@/components/site/layout/SiteHeader";
+import { SiteFooter } from "@/components/site/layout/SiteFooter";
+import { CaseStudyLayout } from "@/components/site/casos-de-exito/CaseStudyLayout";
+import { maoStudioCase } from "@/components/site/casos-de-exito/mao-studio";
 
 export const metadata: Metadata = {
   title: "Mao Studio | Casos de éxito | Evolución IA",
