@@ -16,6 +16,8 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://evolucionia.com"),
+  openGraph: { type: "website", locale: "es_ES", siteName: "Evolución IA" },
   title: "Automatización para estudios de arquitectura | Evolución IA",
   description:
     "Partner tecnológico para estudios de arquitectura y construcción. Automatizamos tareas y conectamos tus herramientas con sistemas a medida.",
